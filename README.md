@@ -1,3 +1,5 @@
+## This project is not affiliated with Innersloth. We are not earning money off of this project.
+
 # airlock-alibi
 A game based on Innersloth's "Among Us".
 
